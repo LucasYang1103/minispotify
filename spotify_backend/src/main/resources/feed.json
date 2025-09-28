@@ -1,0 +1,89 @@
+[
+  {
+    "section_title": "Top mixes",
+    "albums": [
+      {
+        "id": 1,
+        "album": "Hexagonal",
+        "year": "2008",
+        "cover": "https://i1.sndcdn.com/artworks-000136185801-tl0854-t500x500.jpg",
+        "artists": "Lesssang ",
+        "description": "Leessang (Korean: 리쌍) was a South Korean hip hop duo, composed of Kang Hee-gun (Gary or Garie) and Gil Seong-joon (Gil)"
+      },
+      {
+        "id": 2,
+        "album": "Still Fantasy",
+        "year": "2006",
+        "cover": "https://i1.sndcdn.com/artworks-000030446949-dkk692-t500x500.jpg",
+        "artists": "Jay Chou",
+        "description": "Jay Chou(周杰伦; born January 18, 1979) is a Taiwanese singer, songwriter, record producer, rapper, actor, and television personality."
+      },
+      {
+        "id": 3,
+        "album": "Dangerous",
+        "year": "1991",
+        "cover": "https://cdn-p.smehost.net/sites/28d35d54a3c64e2b851790a18a1c4c18/wp-content/uploads/2018/12/181214_dangerous_feat-300x300.jpg",
+        "artists": "Michale Jackson",
+        "description": "Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American singer, songwriter, dancer, and philanthropist. He is regarded as one of the most significant cultural figures of the 20th century."
+      },
+      {
+        "id": 4,
+        "album": "Kite",
+        "year": "2001",
+        "cover": "https://i.discogs.com/IShSa_XXQzy_P1boXZrMiw_gCC5aldCxsOmGmA8ToRo/rs:fit/g:sm/q:90/h:600/w:529/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTI5/ODYtMTQ3OTExMzQz/Ni05NzQ5LmpwZWc.jpeg",
+        "artists": "Stefanie Sun",
+        "description": "Stefanie Sun (孙燕姿) is a Singaporean singer-songwriter. In 2000, she released her debut album, Yan Zi, which won her a Golden Melody Award for Best New Artist."
+      }
+    ]
+  },
+  {
+    "section_title": "Made for you",
+    "albums": [
+      {
+        "id": 5,
+        "album": "No. 89757",
+        "year": "2005",
+        "cover": "https://i.scdn.co/image/ab67616d00001e02cf6457616f19b3c5b1d19e3a",
+        "artists": "JJ Lin",
+        "description": "Wayne Lin Junjie (林俊傑, born 27 March 1981), better known by his stage name JJ Lin, is a Singaporean singer, songwriter, record producer and actor."
+      },
+      {
+        "id": 2,
+        "album": "Still Fantasy",
+        "year": "2006",
+        "cover": "https://i1.sndcdn.com/artworks-000030446949-dkk692-t500x500.jpg",
+        "artists": "Jay Chou",
+        "description": "Jay Chou(周杰伦; born January 18, 1979) is a Taiwanese singer, songwriter, record producer, rapper, actor, and television personality."
+      }
+    ]
+  },
+  {
+    "section_title": "This Is: K-Music",
+    "albums": [
+      {
+        "id": 6,
+        "album": "Nxde",
+        "year": "2022",
+        "cover": "https://i.scdn.co/image/ab67616d00001e0275c9361f973be0b7f2bba95e",
+        "artists": "(G)I-dle",
+        "description": "(G)I-dle (Korean: (여자)아이들), stylized in all caps, is a South Korean girl group formed by Cube Entertainment in 2018."
+      },
+      {
+        "id": 7,
+        "album": "Blackpink in Your Area",
+        "year": "2018",
+        "cover": "https://m.media-amazon.com/images/I/612iUe+EXmL._UF1000,1000_QL80_.jpg",
+        "artists": "Blackpink",
+        "description": "Blackpink (Korean: 블랙핑크) is a South Korean girl group formed by YG Entertainment, consisting of members Jisoo, Jennie, Rosé, and Lisa. "
+      },
+      {
+        "id": 1,
+        "album": "Hexagonal",
+        "year": "2008",
+        "cover": "https://i1.sndcdn.com/artworks-000136185801-tl0854-t500x500.jpg",
+        "artists": "Lesssang",
+        "description": "Leessang (Korean: 리쌍) was a South Korean hip hop duo, composed of Kang Hee-gun (Gary or Garie) and Gil Seong-joon (Gil)"
+      }
+    ]
+  }
+]
